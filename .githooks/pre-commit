@@ -1,0 +1,15 @@
+#!/bin/sh
+# Refuses a commit whose staged text contains a private word or path.
+# Generic checks live here; add your own words, one regular expression per line, to .git/info/private-words
+# (that file is not part of the repo). Turn the hook on once per clone:  git config core.hooksPath .githooks
+words='[A-Za-z]:[\\/]+Users[\\/]+[^\\/ ]+'
+[ -f .git/info/private-words ] && words="$words|$(grep -v '^#' .git/info/private-words | grep . | paste -sd'|' -)"
+hits=$(git diff --cached -U0 --diff-filter=ACM -- . ':!.githooks' | grep '^+' | grep -v '^+++' | grep -inE "$words")
+for f in $(git diff --cached --name-only --diff-filter=ACM -- '*.uasset' '*.umap'); do
+  git show ":$f" | grep -aqiE "$words" && hits="$hits
+binary: $f"
+done
+if [ -n "$hits" ]; then
+  echo "pre-commit: private words or paths found in the staged changes:"; echo "$hits" | head -20
+  echo "Remove them, or commit with --no-verify if this is intended."; exit 1
+fi

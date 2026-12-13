@@ -1,0 +1,6 @@
+# Build output and Python bytecode
+Binaries/
+Intermediate/
+Saved/
+__pycache__/
+*.pyc

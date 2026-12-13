@@ -1,0 +1,28 @@
+{
+  "_about": "Built-in foam presets shipped with the FluidFlux Panel: only FluidFlux's own river defaults. 'sim' = domain foam settings, 'look' = over-material scalar parameters, 'color' = FoamColorBase (r, g, b, a). A project's own presets are one file each in <sets_folder>/_foam_presets/.",
+  "FluidFlux river defaults": {
+    "note": "The river template's foam values, with FoamIntensity 1 (the template itself has 0, which shows no foam).",
+    "sim": {
+      "foamShallowGenerate": 0.1,
+      "foamShallowDepth": 400,
+      "foamWaveGenerate": 0.0,
+      "foamFadeSpeed": 0.001
+    },
+    "look": {
+      "FoamIntensity": 1.0,
+      "FoamShallowScale": 0.05,
+      "FoamSoftIntensity": 0.0,
+      "FoamSoftMax": 0.8,
+      "WaveDetailFastFoam": 1.0,
+      "FoamHardnessWidth": 0.35,
+      "FoamUVScale": 0.0015,
+      "FoamScatteringScale": 2.0
+    },
+    "color": [
+      0.5,
+      0.5,
+      0.5,
+      0.3
+    ]
+  }
+}

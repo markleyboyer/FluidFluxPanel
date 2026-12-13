@@ -1,0 +1,32 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "FluidFlux Panel",
+	"Description": "Dockable editor panel for Fluid Flux 3.x: domain Start/Stop/Reset, a live table of every water source in the level, initial states, static water mesh bakes, water look and foam presets, and rain splashes. Requires Fluid Flux (sold separately).",
+	"Category": "Editor Tools",
+	"CreatedBy": "Markley Boyer",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.8.0",
+	"CanContainContent": true,
+	"Installed": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Plugins": [
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true
+		},
+		{
+			"Name": "EditorScriptingUtilities",
+			"Enabled": true
+		},
+		{
+			"Name": "GeometryScripting",
+			"Enabled": true
+		}
+	]
+}
