@@ -28,7 +28,7 @@ The user guide is [Docs/USER_GUIDE.md](Docs/USER_GUIDE.md).
    - download the zip from the [Releases](../../releases) page and unzip it there, or
    - clone it:
      ```powershell
-     git clone https://github.com/<owner>/FluidFluxPanel.git <YourProject>\Plugins\FluidFluxPanel
+     git clone https://github.com/markleyboyer/FluidFluxPanel.git <YourProject>\Plugins\FluidFluxPanel
      ```
 3. Open the project. The plugin is enabled automatically. If it isn't, use **Edit > Plugins**, search for "FluidFlux Panel", tick it and restart.
 4. Open the panel with **Tools > FluidFlux Panel**. Dock the tab wherever you like; the editor reopens it with your layout.
